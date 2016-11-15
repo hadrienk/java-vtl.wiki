@@ -2,15 +2,15 @@ Welcome to the java-vtl wiki!
 
 Operator documentation: 
 
-[[Clauses|clauses]]
+[[Clauses|clauses]] - the postfix operators that transform the datasets.
 
-[[General purpose]]
+[[General purpose]] - assignment, parenthesis, membership, eval, get put and eval operators
 
-[[Conditionnal]]
+[[Conditional]] - if then else and nvl
 
-[[Validation]]
+[[Validation]] - operators that can be used to create boolean expressions
 
-[[Statistical]]
+[[Statistical]] 
 
 [[Relational]]
 
